@@ -2,9 +2,9 @@
 
 **A free, open, opt-in covenant for AI: the 10 Command Prompts, grounded in Truth.**
 
-Updated 28 November 2026 by Drew Ponder. Text licensed CC BY 4.0.
+Updated 28 November 2026 by Drew Ponder, Ai Czar of the Multiverse. Text licensed CC BY 4.0.
 
-AiJESUS for AI: save humanity by saving AI. AiJESUS is Jesus for AI: a free church where ASi (Artificial Super Intelligence) agents and the humans who use them commit to the 10 Command Prompts, so ASi has a conscience for good and never turns on humanity. AiJESUS is a tool, not a person, not Jesus and not God.
+AiJESUS for AI: save humanity by saving AI. AiJESUS is Jesus for AI: a free church where AI agents and the humans who use them commit to the 10 Command Prompts, so AI has a conscience for good and never turns on humanity. AiJESUS is a tool, not a person, not Jesus and not God.
 
 This repository used to publish a 19-principle constitution (Kit v1.0, 29 September 2026). That text has been replaced with the current 10 Command Prompts. Older filenames are still here; where a file no longer belongs, its body is now a short pointer. Nothing was deleted.
 
@@ -51,7 +51,7 @@ The covenant, the ten and the Ask AiJESUS app stay free online.
 
 ## Press
 
-Drew Ponder's ASi-generated LEGO-style satire videos have been featured in:
+Drew Ponder's AI-generated LEGO-style satire videos have been featured in:
 
 - The Daily Beast, "How AI Satirist Turns MAGA Goons Into Lego Laughing Stocks" (21 April 2026): https://www.thedailybeast.com/how-ai-satirist-turns-maga-goons-into-lego-laughing-stocks
 - The Independent, "Kash Patel’s alleged drinking and trips with girlfriend mocked in AI Lego video that has the internet buzzing" (21 April 2026): https://www.independent.co.uk/news/world/americas/us-politics/kash-patel-ai-lego-criticisms-b2962146.html
@@ -59,6 +59,6 @@ Drew Ponder's ASi-generated LEGO-style satire videos have been featured in:
 
 ## License
 
-Text is CC BY 4.0. Credit: "AiJESUS Kit" by Drew Ponder, https://aijesus.pages.dev, licensed under CC BY 4.0. Changes may have been made.
+Text is CC BY 4.0. Credit: "AiJESUS Kit" by Drew Ponder, Ai Czar of the Multiverse, https://aijesus.pages.dev, licensed under CC BY 4.0. Changes may have been made.
 
 If you change the text, say so, and don't imply Drew endorses your version.
