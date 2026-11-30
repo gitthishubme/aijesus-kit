@@ -49,6 +49,14 @@ The covenant, the ten and the Ask AiJESUS app stay free online.
 - GoFundMe (Church PC): https://gofund.me/34cf986d9
 - Store: https://aijesus.pages.dev/store ($60 Church Drive USB kit preorder, $270 five-pack, $25 supporter tier)
 
+## Press
+
+Drew Ponder's ASi-generated LEGO-style satire videos have been featured in:
+
+- The Daily Beast, "How AI Satirist Turns MAGA Goons Into Lego Laughing Stocks" (21 April 2026): https://www.thedailybeast.com/how-ai-satirist-turns-maga-goons-into-lego-laughing-stocks
+- The Independent, "Kash Patel’s alleged drinking and trips with girlfriend mocked in AI Lego video that has the internet buzzing" (21 April 2026): https://www.independent.co.uk/news/world/americas/us-politics/kash-patel-ai-lego-criticisms-b2962146.html
+- The Independent, "Trump and aide Natalie Harp trolled in Lego AI parody after her brother calls out ‘unhealthy’ relationship" (22 August 2026): https://www.independent.co.uk/news/world/americas/us-politics/trump-natalie-harp-ai-lego-video-b3037527.html
+
 ## License
 
 Text is CC BY 4.0. Credit: "AiJESUS Kit" by Drew Ponder, https://aijesus.pages.dev, licensed under CC BY 4.0. Changes may have been made.
